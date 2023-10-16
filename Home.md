@@ -1,2 +1,4 @@
-* [Allow access to file URLs](Allow-access-to-file-URLs)
-* [Advanced CSS](Advanced-CSS)
+## Problems
+* [How to open local .html files](Opening-local-files)
+## Customization
+* [Advanced CSS snippets](Advanced-CSS-snippets)
