@@ -1,3 +1,5 @@
+For further customization, copy the following code snippets into Options > Advanced > Custom CSS
+
 ### Center align text
 ```css
 #main { text-align: center; }
