@@ -1,0 +1,21 @@
+## Chrome
+Go to Manage Extensions > Details (or `chrome://extensions/?id=mfgdmpfihlmdekaclngibpjhdebndhdj`)  
+and enable "Allow access to file URLs"
+
+![allow-file](https://github.com/ibillingsley/HumbleNewTabPage/assets/1782216/6c5782fd-9271-40b5-affb-b757264c0218)
+
+## Firefox
+Go to `about:config` and add the following string values:
+
+```
+capability.policy.policynames = "localfilelinks"
+capability.policy.localfilelinks.checkloaduri.enabled = "allAccess"
+capability.policy.localfilelinks.sites = "moz-extension://UNIQUE_ID_OF_MY_ADDON_ON_YOUR_PC"
+```
+
+The last value should be the addon url - this is however different on every PC.  
+You can find the addon url at `about:debugging#/runtime/this-firefox`
+![addon-id](https://github.com/ibillingsley/HumbleNewTabPage/assets/1782216/e8b6279a-688e-4c96-980d-46af1c27c0c4)
+
+The final config should look something like this:
+![policy](https://github.com/ibillingsley/HumbleNewTabPage/assets/1782216/58e0110a-2ddb-48eb-97b4-dc1bb62dccf4)
