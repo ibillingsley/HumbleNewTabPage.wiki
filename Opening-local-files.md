@@ -1,4 +1,6 @@
-## Chrome
+Browsers block extension access to local files by default.  
+Follow the instructions below to allow links to local files from the new tab page.
+## Chrome, Edge, Vivaldi
 Go to Manage Extensions > Details (or `chrome://extensions/?id=mfgdmpfihlmdekaclngibpjhdebndhdj`)  
 and enable "Allow access to file URLs"
 
