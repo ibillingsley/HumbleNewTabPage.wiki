@@ -1,6 +1,6 @@
 Browsers block extension access to local files by default.  
 Follow the instructions below to allow links to local files from the new tab page.
-## Chrome, Edge, Vivaldi
+## Chrome, Edge, Vivaldi, etc.
 Go to Manage Extensions > Details (or `chrome://extensions/?id=mfgdmpfihlmdekaclngibpjhdebndhdj`)  
 and enable "Allow access to file URLs"
 
@@ -9,15 +9,16 @@ and enable "Allow access to file URLs"
 ## Firefox
 Go to `about:config` and add the following string values:
 
-```
-capability.policy.policynames = "localfilelinks"
-capability.policy.localfilelinks.checkloaduri.enabled = "allAccess"
-capability.policy.localfilelinks.sites = "moz-extension://UNIQUE_ID_OF_MY_ADDON_ON_YOUR_PC"
-```
+| Name | Value |
+| --- | --- |
+| capability.policy.policynames | localfilelinks |
+| capability.policy.localfilelinks.checkloaduri.enabled | allAccess |
+| capability.policy.localfilelinks.sites | moz-extension://UNIQUE_ID_OF_ADDON_ON_YOUR_PC |
 
-The last value should be the addon url - this is however different on every PC.  
-You can find the addon url at `about:debugging#/runtime/this-firefox`
+
+The last value should be the addon URL - **this is different on every PC**.  
+You can find the addon URL at `about:debugging#/runtime/this-firefox`
 ![addon-id](https://github.com/ibillingsley/HumbleNewTabPage/assets/1782216/e8b6279a-688e-4c96-980d-46af1c27c0c4)
 
-The final config should look something like this:
+The final config should look something like this (except for the addon URL which is different on every PC):
 ![policy](https://github.com/ibillingsley/HumbleNewTabPage/assets/1782216/58e0110a-2ddb-48eb-97b4-dc1bb62dccf4)
