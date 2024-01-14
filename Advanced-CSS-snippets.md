@@ -19,3 +19,12 @@ For further customization, copy the following code snippets into Options > Advan
 ```css
 #main .icon { display: none; }
 ```
+
+### Custom bookmark icon
+```css
+#main a[href^="https://example.com"] img {
+    content: url("https://example.com/icon.png");
+}
+```
+Replace `https://example.com` with bookmark URL and `https://example.com/icon.png` with icon URL.  
+For local image file, convert to base64 URL with https://jpillora.com/base64-encoder/
