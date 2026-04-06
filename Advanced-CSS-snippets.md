@@ -27,4 +27,13 @@ For further customization, copy the following code snippets into Options > Advan
 }
 ```
 Replace `https://example.com` with bookmark URL and `https://example.com/icon.png` with icon URL.  
-For local image file, convert to base64 URL with https://jpillora.com/base64-encoder/
+For local image file, convert to base64 URL with https://narcolepticinsomniac.github.io/base64-encoder/
+
+### Column background
+```css
+.column > * {
+  background: rgba(0, 0, 0, 0.3); /* dark background, for light try rgba(255, 255, 255, 0.3) */
+  border-radius: 30px;
+  margin: 0 10px !important; /* column gap */
+}
+```
